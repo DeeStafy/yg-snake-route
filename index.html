@@ -8,7 +8,7 @@
   <meta property="og:type" content="article">
   <meta property="og:title" content="วิธีไปจุดฟาร์มงูปะการัง | Yulgang Rebuild">
   <meta property="og:description" content="เดินจริงด้วย RichyCala • ฮอนบัล → เฒ่ายา → ยันต์อสรพิษ → จุดงู">
-  <meta property="og:image" content="https://deestafy.github.io/yg-snake-route/10-bigmap-party-dot.jpg">
+  <meta property="og:image" content="https://deestafy.github.io/yg-snake-route/13-arrived-snake-spot-with-party.jpg">
   <title>วิธีไปจุดฟาร์มงูปะการัง | Yulgang Rebuild</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -48,11 +48,11 @@
   <script>
     const phases=[{name:"จากชินมูถึงจุดงู",range:[0,4]}];
     const steps=[
-      {title:"เริ่มที่ชินมู",desc:"หยุดบอท เปิดกระเป๋าแล้วใช้ยันต์กลับเมือง(พรรคฮอนบัล) เพื่อไปซื้อยันต์อสรพิษ",where:"ชินมู CH1 · [2083, −42]",img:"00-start-chinmu.jpg"},
-      {title:"ยืนหน้าเฒ่ายาในฮอนบัล",desc:"ถึงฮอนบัลแล้วเปิดแผนที่ใหญ่ เลือก NPC เฒ่ายา และเดินไปยืนหน้าร้านก่อนคลิกคุย",where:"ฮอนบัล · เฒ่ายา [828, 2115]",img:"02-oldmedicine-standing.jpg"},
+      {title:"วาร์ปจากชินมูไปฮอนบัล",desc:"หยุดบอทที่ชินมู เปิดกระเป๋า แล้วคลิกขวา ยันต์กลับเมือง(พรรคฮอนบัล) เพื่อวาร์ปไปฮอนบัล",where:"เริ่มที่ชินมู CH1 · [2083, −42]",img:"00-start-chinmu.jpg"},
+      {title:"ไปหาเฒ่ายาที่ฮอนบัล",desc:"เมื่อถึงฮอนบัล เปิดแผนที่ใหญ่ เลือก NPC เฒ่ายา แล้วดับเบิลคลิกชื่อให้ตัวละครเดินไป ยืนหน้าร้านตามภาพและคลิกคุยกับเฒ่ายา",where:"ฮอนบัล · เฒ่ายา [828, 2115]",img:"02-oldmedicine-standing.jpg"},
       {title:"ซื้อและใช้ยันต์อสรพิษ",desc:"คุยกับเฒ่ายา เลือก ซื้อมา/ขายไป แล้วหา ยันต์กลับเมือง(พรรคอสรพิษ) ราคา 8,000 สลึง คลิกยันต์ในร้านและช่องว่างกระเป๋า ยืนยันจำนวน 1 ตรวจแชทว่าซื้อสำเร็จ จากนั้นปิดร้าน ชี้ตรวจชื่อยันต์ในกระเป๋า แล้วคลิกขวาใช้",where:"ยันต์อสรพิษ 1 ใบ · 8,000 สลึง",img:"05-shop-price-asorapit-scroll.jpg"},
-      {title:"ตรวจเมืองอสรพิษ",desc:"ถึงเมืองแล้วตรวจชื่อ พรรคอสรพิษ และแชนแนลมุมขวาบนให้ตรงกับปาร์ตี้ ตัวอย่างนี้เป็น CH1",where:"อสรพิษ CH1 · [983, 527]",img:"10-bigmap-party-dot.jpg"},
-      {title:"เดินไปจุดฟาร์มในวงเล็ก",desc:"เปิดแผนที่ใหญ่ แล้วคลิกใกล้จุดที่วงแดงเล็กไว้ใต้เมือง ตัวละครจะเดินลงใต้ไปหาปาร์ตี้ หากหยุดกลางทาง ให้คลิกจุดเดิมบนแผนที่อีกครั้ง",where:"จุดงู CH1 · ใกล้ [735, −731]",img:"10-bigmap-party-dot.jpg",ring:true}
+      {title:"เดินตามแผนที่ไปจุดฟาร์ม",desc:"หลังใช้ยันต์จะถึงเมืองพรรคอสรพิษ ตรวจแชนแนลให้ตรงกับปาร์ตี้ (ตัวอย่าง CH1) เปิดแผนที่ใหญ่ แล้วคลิกใกล้วงแดงเล็กใต้เมืองเพื่อให้ตัวละครเดินไปจุดงู หากหยุดกลางทาง ให้คลิกจุดเดิมอีกครั้ง",where:"เมืองอสรพิษ [983, 527] → จุดงู [735, −731]",img:"10-bigmap-party-dot.jpg",ring:true},
+      {title:"ถึงจุดงูและสมาชิกปาร์ตี้",desc:"เดินจนเห็นงูปะการัง Lv60 และยืนข้างสมาชิกปาร์ตี้ ตรวจแผนที่ พรรคอสรพิษ, CH1 และพิกัดก่อนเปิดบอทที่จุดใหม่",where:"พรรคอสรพิษ CH1 · [735, −731]",img:"13-arrived-snake-spot-with-party.jpg"}
     ];
     const toc=document.getElementById('toc');const mount=document.getElementById('steps');
     for(const phase of phases){const h=document.createElement('div');h.className='phase';h.innerHTML=`<span>ขั้น ${String(phase.range[0]+1).padStart(2,'0')}–${String(phase.range[1]+1).padStart(2,'0')}</span><h2>${phase.name}</h2>`;mount.append(h);for(let i=phase.range[0];i<=phase.range[1];i++){const s=steps[i];const id=`step-${i+1}`;const el=document.createElement('article');el.className='step';el.id=id;el.innerHTML=`<div class="step-head"><span class="step-num">${String(i+1).padStart(2,'0')}</span><div><h3>${s.title}</h3><p>${s.desc}</p><span class="coords">⌖ ${s.where}</span></div></div><button class="shot" type="button" data-image="${s.img}" data-title="ขั้น ${i+1}: ${s.title}" data-ring="${s.ring?'true':'false'}" aria-label="ขยายภาพขั้น ${i+1}"><img src="${s.img}" alt="ภาพเกมขั้น ${i+1}: ${s.title}" loading="${i<2?'eager':'lazy'}">${s.ring?'<span class="farm-ring" aria-hidden="true"></span>':''}<span class="zoom">ดูภาพเต็ม ⤢</span></button><div class="step-foot"><span>ภาพจริงจาก RichyCala</span><strong>${s.where}</strong></div>`;mount.append(el);const a=document.createElement('a');a.href=`#${id}`;a.className='side-link';a.innerHTML=`<span class="side-n">${String(i+1).padStart(2,'0')}</span><span>${s.title}</span>`;toc.append(a)}}
